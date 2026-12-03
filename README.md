@@ -8,7 +8,7 @@ A modernization of the NYCUNO website using **Astro** and **Tailwind CSS**. The 
 - [x] Initialize Astro project and local development setup
 - [x] Migrate existing website pages
 - [x] Validate visual consistency, responsiveness, and integrations
-- [ ] Integrate Decap CMS for content management
+- [x] Integrate Decap CMS for content management
 - [ ] Configure and validate production deployment
 
 ## Technology Stack
