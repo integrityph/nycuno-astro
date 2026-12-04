@@ -14,7 +14,7 @@ if (!trustSafetyPage) {
 }
 
 const heading = trustSafetyPage.data.heading;
-const body = await marked.parse(trustSafetyPage.body ?? "");
+const body = await marked.parse(trustSafetyPage.body ?? "", { breaks: true });
 ---
 
 <MainLayout

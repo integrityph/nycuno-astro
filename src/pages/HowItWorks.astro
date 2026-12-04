@@ -14,7 +14,7 @@ if (!howItWorksPage) {
 }
 
 const heading = howItWorksPage.data.heading;
-const body = await marked.parse(howItWorksPage.body ?? "");
+const body = await marked.parse(howItWorksPage.body ?? "", { breaks: true });
 ---
 
 <MainLayout

@@ -14,7 +14,7 @@ if (!termsConditionsPage) {
 }
 
 const heading = termsConditionsPage.data.heading;
-const body = await marked.parse(termsConditionsPage.body ?? "");
+const body = await marked.parse(termsConditionsPage.body ?? "", { breaks: true });
 ---
 
 <MainLayout

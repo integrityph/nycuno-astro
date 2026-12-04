@@ -14,7 +14,7 @@ if (!helpCenterPage) {
 }
 
 const heading = helpCenterPage.data.heading;
-const body = await marked.parse(helpCenterPage.body ?? "");
+const body = await marked.parse(helpCenterPage.body ?? "", { breaks: true });
 ---
 
 <MainLayout

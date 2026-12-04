@@ -523,7 +523,7 @@ const AboutPreview = ({ entry, document: previewDocument }) => {
     // Update the Markdown body.
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1020,7 +1020,7 @@ const LegalPreview = ({ entry, document: previewDocument }) => {
 
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1140,7 +1140,7 @@ const TermsConditionsPreview = ({ entry, document: previewDocument }) => {
 
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1260,7 +1260,7 @@ const HowItWorksPreview = ({ entry, document: previewDocument }) => {
 
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1380,7 +1380,7 @@ const TrustSafetyPreview = ({ entry, document: previewDocument }) => {
 
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1613,7 +1613,7 @@ const HelpCenterPreview = ({ entry, document: previewDocument }) => {
 
     if (body !== undefined) {
       const renderedBody = marked
-        .parse(body ?? '')
+        .parse(body ?? '', { breaks: true })
         .replace(
           /<(h2|h3|p|ul|ol|li)(\s|>)/g,
           '<$1 data-reveal="up"$2',
@@ -1732,7 +1732,7 @@ const CreateTosPreview = (documentType, audience) => {
 
       if (body !== undefined) {
         const renderedBody = marked
-          .parse(body ?? '')
+          .parse(body ?? '', { breaks: true })
           .replace(
             /<(h2|h3|p|ul|ol|li)(\s|>)/g,
             '<$1 data-reveal="up"$2',

@@ -26,7 +26,7 @@ export async function getStaticPaths() {
 const { page } = Astro.props;
 
 const title = page.data.title;
-const body = await marked.parse(page.body ?? "");
+const body = await marked.parse(page.body ?? "", { breaks: true });
 
 const pageTitle = `${title} | NYCUNO`;
 ---

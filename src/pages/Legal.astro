@@ -11,7 +11,7 @@ if (!legalPage) {
 }
 
 const { heading } = legalPage.data;
-const body = await marked.parse(legalPage.body ?? '');
+const body = await marked.parse(legalPage.body ?? '', { breaks: true });
 ---
 
 <MainLayout

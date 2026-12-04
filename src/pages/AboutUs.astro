@@ -11,7 +11,7 @@ if (!aboutPage) {
 }
 
 const { heading } = aboutPage.data;
-const body = await marked.parse(aboutPage.body ?? '');
+const body = await marked.parse(aboutPage.body ?? '', { breaks: true });
 ---
 
 <MainLayout
