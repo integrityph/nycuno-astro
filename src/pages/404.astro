@@ -1,0 +1,66 @@
+
+---
+import MainLayout from "@/layouts/MainLayout.astro";
+
+const homeUrl = import.meta.env.BASE_URL;
+---
+
+<MainLayout
+  title="Page Not Found | NYCUNO"
+  description="The page you're looking for could not be found."
+  lang="en"
+  currentPage="404"
+>
+  <main class="relative flex min-h-[65vh] items-center justify-center overflow-hidden bg-[#fdfae8] px-6 py-24">
+
+    <!-- Decorative background elements -->
+    <div
+      class="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#e7ca17]/10 blur-3xl"
+    ></div>
+
+    <div
+      class="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-[#e7ca17]/10 blur-3xl"
+    ></div>
+
+    <div class="relative z-10 mx-auto max-w-2xl text-center">
+
+      <!-- Error code -->
+      <div class="mb-6">
+        <span
+          class="inline-flex items-center rounded-full border border-[#e7ca17]/50 bg-[#e7ca17]/15 px-4 py-2 text-sm font-semibold tracking-wider text-[#8b7a0e]"
+        >
+          ERROR 404
+        </span>
+      </div>
+
+      <!-- Main heading -->
+      <h1 class="mb-5 text-5xl font-extrabold tracking-tight text-[#111] sm:text-7xl">
+        Lost your way?
+      </h1>
+
+      <!-- Description -->
+      <p class="mx-auto mb-9 max-w-lg text-base leading-relaxed text-[#757575] sm:text-lg">
+        Looks like this ride has taken a wrong turn.
+        The page you're looking for doesn't exist or may have been moved.
+      </p>
+
+      <!-- Action -->
+      <div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <a
+          href={homeUrl}
+          class="inline-flex min-h-12 items-center justify-center rounded-full bg-[#e7ca17] px-8 py-3 font-semibold text-[#111] transition-colors hover:bg-[#d6b900] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#8b7a0e]"
+        >
+          Back to Homepage
+        </a>
+      </div>
+
+      <p class="mt-10 text-sm text-[#757575]">
+        Need help? <a
+          href={`${homeUrl}ContactUs/`}
+          class="font-semibold text-[#111] underline decoration-[#e7ca17] decoration-2 underline-offset-4 hover:text-[#8b7a0e]"
+        >Contact Us</a>
+      </p>
+
+    </div>
+  </main>
+</MainLayout>
