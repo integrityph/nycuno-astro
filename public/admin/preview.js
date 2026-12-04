@@ -1634,6 +1634,127 @@ const HelpCenterPreview = ({ entry, document: previewDocument }) => {
   `;
 };
 
+const CreateTosPreview = (documentType, audience) => {
+  return ({ entry, document: previewDocument }) => {
+    const [isReady, setIsReady] = useState(false);
+
+    const previewRootId = 'nycuno-tos-preview-root';
+
+    useEffect(() => {
+      let cancelled = false;
+
+      const favicon = previewDocument.createElement('link');
+      favicon.rel = 'icon';
+      favicon.href = 'data:,';
+      previewDocument.head.appendChild(favicon);
+
+      const previewUrl = new URL(
+        `../preview/tos/${documentType}/${audience}/`,
+        window.location.href,
+      );
+
+      async function loadPreview() {
+        try {
+          const response = await fetch(previewUrl);
+
+          if (!response.ok) {
+            throw new Error(`Preview request failed: ${response.status}`);
+          }
+
+          const htmlText = await response.text();
+          const parsedDocument = new DOMParser().parseFromString(
+            htmlText,
+            'text/html',
+          );
+
+          if (cancelled) return;
+
+          const root = previewDocument.getElementById(previewRootId);
+
+          if (!root) {
+            throw new Error('TOS preview container was not found.');
+          }
+
+          previewDocument.body.className = parsedDocument.body.className;
+
+          parsedDocument.head
+            .querySelectorAll(
+              'link[rel="stylesheet"], link[rel="preconnect"], style',
+            )
+            .forEach((node) => {
+              const clone = previewDocument.importNode(node, true);
+
+              if (clone.tagName === 'LINK') {
+                const href = clone.getAttribute('href');
+
+                if (href) {
+                  clone.href = new URL(href, previewUrl).href;
+                }
+              }
+
+              previewDocument.head.appendChild(clone);
+            });
+
+          root.innerHTML = parsedDocument.body.innerHTML;
+
+          setIsReady(true);
+        } catch (error) {
+          console.error('NYCUNO TOS preview error:', error);
+
+          const root = previewDocument.getElementById(previewRootId);
+
+          if (root) {
+            root.textContent = 'Unable to load the legal document preview.';
+          }
+        }
+      }
+
+      loadPreview();
+
+      return () => {
+        cancelled = true;
+      };
+    }, [previewDocument]);
+
+    useEffect(() => {
+      if (!isReady) return;
+
+      const title = entry.getIn(['data', 'title']);
+      const body = entry.getIn(['data', 'body']);
+
+      if (title !== undefined) {
+        previewDocument
+          .querySelectorAll('[data-key-path="title"]')
+          .forEach((element) => {
+            element.textContent = title ?? '';
+          });
+      }
+
+      if (body !== undefined) {
+        const renderedBody = marked
+          .parse(body ?? '')
+          .replace(
+            /<(h2|h3|p|ul|ol|li)(\s|>)/g,
+            '<$1 data-reveal="up"$2',
+          );
+
+        previewDocument
+          .querySelectorAll('[data-key-path="body"]')
+          .forEach((element) => {
+            element.innerHTML = renderedBody;
+          });
+      }
+    }, [entry, isReady, previewDocument]);
+
+    return html`
+      <div id="nycuno-tos-preview-root">
+        Loading NYCUNO legal document preview...
+      </div>
+    `;
+  };
+};
+
+
 CMS.registerPreviewTemplate('homepage', HomepagePreview);
 CMS.registerPreviewTemplate('about', AboutPreview);
 CMS.registerPreviewTemplate('contact', ContactPreview);
@@ -1643,4 +1764,22 @@ CMS.registerPreviewTemplate("terms-conditions", TermsConditionsPreview);
 CMS.registerPreviewTemplate("how-it-works", HowItWorksPreview);
 CMS.registerPreviewTemplate("trust-safety", TrustSafetyPreview);
 CMS.registerPreviewTemplate('privacy-policy', PrivacyPolicyPreview);
-CMS.registerPreviewTemplate("help-center", HelpCenterPreview);
+CMS.registerPreviewTemplate('help-center', HelpCenterPreview);
+CMS.registerPreviewTemplate(
+  'customer-terms-conditions',
+  CreateTosPreview('terms-conditions', 'customer'),
+);
+CMS.registerPreviewTemplate(
+  'provider-terms-conditions',
+  CreateTosPreview('terms-conditions', 'provider'),
+);
+CMS.registerPreviewTemplate(
+  'customer-privacy-policy',
+  CreateTosPreview('privacy-policy', 'customer'),
+);
+CMS.registerPreviewTemplate(
+  'provider-privacy-policy',
+  CreateTosPreview('privacy-policy', 'provider'),
+);
+
+

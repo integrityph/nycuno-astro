@@ -1,0 +1,51 @@
+---
+import "@/styles/global.css";
+import { getCollection } from "astro:content";
+import { marked } from "marked";
+import TosContent from "@/components/tos/TosContent.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("tosPages");
+
+  return pages.map((page) => {
+    const [document, audience] = page.id.split("/");
+
+    return {
+      params: {
+        document,
+        audience,
+      },
+      props: {
+        page,
+      },
+    };
+  });
+}
+
+const { page } = Astro.props;
+
+const title = page.data.title;
+const body = await marked.parse(page.body ?? "");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | NYCUNO Preview</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="m-0 min-h-screen bg-white">
+    <div id="nycuno-tos-preview-root">
+      <TosContent title={title} body={body} />
+    </div>
+  </body>
+</html>

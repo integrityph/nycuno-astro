@@ -378,3 +378,71 @@ collections:
           - label: Help Center Content
             name: body
             widget: markdown
+
+      - name: customer-terms-conditions
+        label: Customer Terms & Conditions
+        file: src/content/tos/terms-conditions/customer.md
+        fields:
+          - label: Page Title
+            name: title
+            widget: string
+
+          - label: Page Description
+            name: description
+            widget: string
+            required: false
+
+          - label: Terms & Conditions Content
+            name: body
+            widget: markdown
+
+      - name: provider-terms-conditions
+        label: Provider Terms & Conditions
+        file: src/content/tos/terms-conditions/provider.md
+        fields:
+          - label: Page Title
+            name: title
+            widget: string
+
+          - label: Page Description
+            name: description
+            widget: string
+            required: false
+
+          - label: Terms & Conditions Content
+            name: body
+            widget: markdown
+
+      - name: customer-privacy-policy
+        label: Customer Privacy Policy
+        file: src/content/tos/privacy-policy/customer.md
+        fields:
+          - label: Page Title
+            name: title
+            widget: string
+
+          - label: Page Description
+            name: description
+            widget: string
+            required: false
+
+          - label: Privacy Policy Content
+            name: body
+            widget: markdown
+
+      - name: provider-privacy-policy
+        label: Provider Privacy Policy
+        file: src/content/tos/privacy-policy/provider.md
+        fields:
+          - label: Page Title
+            name: title
+            widget: string
+
+          - label: Page Description
+            name: description
+            widget: string
+            required: false
+
+          - label: Privacy Policy Content
+            name: body
+            widget: markdown
