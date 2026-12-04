@@ -26,7 +26,7 @@ collections:
               - { label: Background Image, name: background_image, widget: image }
               - { label: Promotional Image, name: promotional_image, widget: image, required: false }
               - { label: Promotional Image Alt, name: promotional_image_alt, widget: string, required: false }
-          - label: Why Choose NYC Uno
+          - label: Why Choose NYC UNO
             name: benefits
             widget: object
             fields:

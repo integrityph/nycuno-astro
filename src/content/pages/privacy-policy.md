@@ -1,11 +1,11 @@
 ---
 title: Privacy Policy
-description: Read NYCUNO's Privacy Policy.
+description: Read NYC UNO's Privacy Policy.
 ---
 
 ### Introduction
 
-This Privacy Policy outlines how NYCUNO Incorporated, along with its subsidiaries, affiliates, and associated entities (collectively referred to as "NYCUNO," "we," "us," or "our"), gathers, utilizes, processes, and shares your personal information through our mobile applications, websites ("Apps" and "Websites"), and other services we provide globally (collectively, "Services"). This policy applies to all users, including consumers, agents, vendors, suppliers, partners (such as drivers, delivery personnel, and merchants), contractors, and service providers (collectively referred to as "you" or "your").
+This Privacy Policy outlines how NYC UNO Incorporated, along with its subsidiaries, affiliates, and associated entities (collectively referred to as "NYC UNO," "we," "us," or "our"), gathers, utilizes, processes, and shares your personal information through our mobile applications, websites ("Apps" and "Websites"), and other services we provide globally (collectively, "Services"). This policy applies to all users, including consumers, agents, vendors, suppliers, partners (such as drivers, delivery personnel, and merchants), contractors, and service providers (collectively referred to as "you" or "your").
 
 "Personal Information" refers to any data that can be used to identify you or from which you can be identified. This includes but is not limited to your name, nationality, phone number, financial details, interests, email address, images, government IDs, biometric data, race, birthdate, marital status, religion, health details, vehicle information, employment history, and financial records.
 
@@ -71,7 +71,7 @@ Parents or guardians should not allow minors to submit Personal Information. If 
 
 ## II. USE OF PERSONAL INFORMATION
 
-NYCUNO may use your Personal Information for the following purposes ("Purposes"):
+NYC UNO may use your Personal Information for the following purposes ("Purposes"):
 
 ### Service Delivery
 

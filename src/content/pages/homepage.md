@@ -1,15 +1,15 @@
 ---
 hero:
   brand_text: NYC
-  brand_suffix: Uno
-  heading_prefix: Ride For
-  heading_highlight: Less
+  brand_suffix: UNO
+  heading_prefix: Ride For Less,
+  heading_highlight: Drive For More
   description: Fast, reliable, and affordable rides across New York City.
   background_image: /images/uploads/nycuno-landing-img1.jpg
   promotional_image: ''
   promotional_image_alt: ''
 benefits:
-  heading: Why Choose NYC Uno?
+  heading: Why Choose NYC UNO?
   items:
     - title: Affordable Rides
       description: Get where you need to be without stretching your budget, while enjoying a service designed for convenience and value. Smart journeys don't have to cost more.
@@ -32,17 +32,17 @@ how_it_works:
   background_image: /assets/img/bg-yellow.jpg
   steps:
     - title: Download & Sign Up
-      description: Get the NYC Uno app on your phone and create your account in minutes.
+      description: Get the NYC UNO app on your phone and create your account in minutes.
       image: /assets/img/home/iMockup - Google Pixel 8 Pro.png
-      image_alt: NYCUNO app displayed on a Google Pixel phone
+      image_alt: NYC UNO app displayed on a Google Pixel phone
     - title: Book Your Ride
       description: Enter your destination, choose your ride option, and confirm your pickup.
       image: /assets/img/home/iMockup - Google Pixel 8 Pro front.png
-      image_alt: NYCUNO ride booking screen displayed on a phone
+      image_alt: NYC UNO ride booking screen displayed on a phone
     - title: Track & Arrive
       description: Watch your driver approach on the map and enjoy a smooth journey.
       image: /assets/img/home/iMockup - Google Pixel 8 Pro tilt.png
-      image_alt: NYCUNO app displayed on an angled phone mockup
+      image_alt: NYC UNO app displayed on an angled phone mockup
 services:
   heading: Our Services
   items:
@@ -56,8 +56,8 @@ services:
       description: Plan ahead and schedule your rides for a specific date and time, ensuring you're never late for an important event.
       icon: assets/img/icon/lucide-CalendarDays-Outlined.svg
 drive_with_us:
-  heading: Drive with Us. Earn More with NYC Uno.
-  description: Join our growing network of drivers and take control of your earnings. Enjoy higher commissions and flexible hours with NYC Uno.
+  heading: Drive with Us. Earn More with NYC UNO.
+  description: Join our growing network of drivers and take control of your earnings. Enjoy higher commissions and flexible hours with NYC UNO.
   button_text: Apply to Drive
   button_url: https://play.google.com/store/apps/details?id=com.nycuno.driver
   benefits:
@@ -93,7 +93,7 @@ ride_options:
       icon: assets/img/icon/lucide-Gem-Outlined.svg
 promotional_banners:
   items:
-    - heading: Drive & Earn with NYC Uno
+    - heading: Drive & Earn with NYC UNO
       button_text: Apply to Drive
       button_url: https://play.google.com/store/apps/details?id=com.nycuno.driver
       theme: dark
@@ -103,15 +103,15 @@ promotional_banners:
       theme: yellow
 easy_registration:
   heading: Easy Registration
-  description: Register yourself and take amazing benefits from NYC Uno. Drivers can register and earn for the Rides. Users can register and book their Rides.
+  description: Register yourself and take amazing benefits from NYC UNO. Drivers can register and earn for the Rides. Users can register and book their Rides.
   items:
     - title: Register as a Rider
       image: nyc_img/pexels-cottonbro-4606338.jpg
-      image_alt: Rider registering for NYC Uno
+      image_alt: Rider registering for NYC UNO
       url: https://play.google.com/store/apps/details?id=com.nycuno.user
     - title: Register as a Driver
       image: nyc_img/pexels-jeshoots-com-147458-13861.jpg
-      image_alt: Driver registering to drive with NYC Uno
+      image_alt: Driver registering to drive with NYC UNO
       url: https://play.google.com/store/apps/details?id=com.nycuno.driver
 testimonials:
   heading: What Our Riders Say

@@ -1,6 +1,6 @@
 ---
 title: Terms & Conditions
-description: Terms and conditions for NYCUNO customers.
+description: Terms and conditions for NYC UNO customers.
 ---
 
 Welcome to NYC UNO, a cutting-edge platform connecting users with various services, designed to enhance your convenience and lifestyle. NYC UNO aims to provide an efficient and seamless experience, and by using the NYC UNO application ("the App"), You are consenting to be bound by these T&Cs. It is essential to thoroughly review and understand the following T&Cs, as they govern your use of the App. Please refrain from using the App if you do not agree with any part of these T&Cs.

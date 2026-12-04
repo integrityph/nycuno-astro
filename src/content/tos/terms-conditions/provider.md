@@ -1,6 +1,6 @@
 ---
 title: NYC UNO, INC — Terms and Conditions
-description: Terms and conditions for NYCUNO providers.
+description: Terms and conditions for NYC UNO providers.
 ---
 
 These Terms and Conditions ("Terms") govern your access to and use of the NYC UNO, INC mobile application and related dispatch services (collectively, the "Platform"). NYC UNO, INC is a TLC-licensed Black Car Base operating under authority granted by the New York City Taxi and Limousine Commission ("TLC") under Base License No. B03725. By registering as a Driver or using the Platform in any capacity, you agree to be bound by these Terms.

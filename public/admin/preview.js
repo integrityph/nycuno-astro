@@ -177,7 +177,7 @@ const HomepagePreview = ({ entry, getAsset, document: previewDocument }) => {
         });
     }
 
-    // Why Choose NYC Uno Section
+    // Why Choose NYC UNO Section
     if (benefits) {
       setText('benefits.heading', benefits.heading);
 

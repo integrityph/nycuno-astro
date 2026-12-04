@@ -8,5 +8,5 @@ download:
   google_play_image: /images/uploads/google-play.svg
   background_image: /images/uploads/pexels-mcraftpix-21014.jpg
   phone_image: /images/uploads/iMockup - Samsung S20.png
-  phone_image_alt: NYCUNO app displayed on a Samsung Galaxy S20
+  phone_image_alt: NYC UNO app displayed on a Samsung Galaxy S20
 ---

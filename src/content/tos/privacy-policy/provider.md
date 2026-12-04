@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: Privacy policy for NYCUNO providers.
+description: Privacy policy for NYC UNO providers.
 ---
 
 **Introduction**

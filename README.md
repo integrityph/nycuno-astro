@@ -1,6 +1,6 @@
-# NYCUNO Website
+# NYC UNO Website
 
-A modernization of the NYCUNO website using **Astro** and **Tailwind CSS**. The goal is to establish a stable static-site foundation, migrate existing pages while preserving their functionality, and later introduce **Decap CMS** so authorized management users can update website content.
+A modernization of the NYC UNO website using **Astro** and **Tailwind CSS**. The goal is to establish a stable static-site foundation, migrate existing pages while preserving their functionality, and later introduce **Decap CMS** so authorized management users can update website content.
 
 ## Project Status
 

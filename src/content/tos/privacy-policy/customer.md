@@ -1,6 +1,6 @@
 ---
 title: Privacy Policy
-description: Privacy policy for NYCUNO customers.
+description: Privacy policy for NYC UNO customers.
 ---
 
 **Introduction**
