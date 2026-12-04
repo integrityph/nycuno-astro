@@ -1,52 +1,30 @@
 ---
+import { getCollection } from "astro:content";
+
 const base = import.meta.env.BASE_URL;
-// const socialLinks = [
-//   {
-//     name: 'Facebook',
-//     icon: 'facebook',
-//     href: 'https://www.facebook.com/',
-//   },
-//   {
-//     name: 'Instagram',
-//     icon: 'instagram',
-//     href: 'https://www.instagram.com/',
-//   },
-//   {
-//     name: 'X',
-//     icon: 'x',
-//     href: 'https://x.com/',
-//   },
-//   {
-//     name: 'YouTube',
-//     icon: 'youtube',
-//     href: 'https://www.youtube.com/',
-//   },
-//   {
-//     name: 'LinkedIn',
-//     icon: 'linkedin',
-//     href: 'https://www.linkedin.com/',
-//   },
-//   {
-//     name: 'TikTok',
-//     icon: 'tiktok',
-//     href: 'https://www.tiktok.com/',
-//   },
-// ];
+
+const footerEntries = await getCollection("footerPages");
+const footer = footerEntries[0];
+
+const socialLinks = (footer?.data.social_links ?? []).filter(
+  (social) => social.enabled,
+);
 ---
 
 <div>
   <h3 class="mb-2 text-lg font-semibold text-white">
     Be Social
   </h3>
+
   <p class="max-w-sm text-sm leading-6 mb-4">
     Follow NYC Uno and stay connected with our latest updates.
   </p>
 
-  <!-- <ul class="flex flex-wrap items-center gap-4">
+  <ul class="flex flex-wrap items-center gap-4">
     {socialLinks.map((social) => (
       <li>
         <a
-          href={social.href}
+          href={social.url}
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`Visit NYCUNO on ${social.name}`}
@@ -57,7 +35,7 @@ const base = import.meta.env.BASE_URL;
                 focus-visible:outline-white"
         >
           <img
-            src={`${base}images/social/${social.icon}.svg`}
+            src={`${base}${social.icon.replace(/^\/+/, "")}`}
             alt=""
             aria-hidden="true"
             class="size-5 object-contain"
@@ -66,5 +44,5 @@ const base = import.meta.env.BASE_URL;
         </a>
       </li>
     ))}
-  </ul> -->
+  </ul>
 </div>

@@ -240,6 +240,23 @@ const tosPages = defineCollection({
   }),
 });
 
+const footerPages = defineCollection({
+  loader: glob({
+    pattern: "footer.md",
+    base: "./src/content/pages",
+  }),
+  schema: z.object({
+    social_links: z.array(
+      z.object({
+        name: z.string(),
+        icon: z.string(),
+        url: z.string(),
+        enabled: z.boolean(),
+      }),
+    ),
+  }),
+});
+
 export const collections = {
   pages,
   aboutPages,
@@ -251,5 +268,6 @@ export const collections = {
   termsConditionsPages,
   privacyPolicy, 
   helpCenterPages,
-  tosPages
+  tosPages,
+  footerPages
 };

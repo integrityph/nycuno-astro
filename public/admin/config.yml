@@ -446,3 +446,29 @@ collections:
           - label: Privacy Policy Content
             name: body
             widget: markdown
+
+      - name: footer
+        label: Footer Settings
+        file: src/content/pages/footer.md
+        fields:
+          - label: Social Links
+            name: social_links
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - label: Platform Name
+                name: name
+                widget: string
+
+              - label: Social Icon
+                name: icon
+                widget: image
+
+              - label: Profile URL
+                name: url
+                widget: string
+
+              - label: Enabled
+                name: enabled
+                widget: boolean
+                default: true
