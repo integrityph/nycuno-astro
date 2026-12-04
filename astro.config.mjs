@@ -5,8 +5,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { fileURLToPath } from "node:url";
 
 export default defineConfig({
-  site: "https://integrityph.github.io",
-  base: "/nycuno-astro/",
+  site: "https://nycuno.com",
+  base: "/",
   markdown: {
     processor: unified({
       remarkPlugins: [remarkBreaks],
