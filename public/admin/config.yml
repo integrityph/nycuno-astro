@@ -24,8 +24,8 @@ collections:
               - { label: Heading Highlight, name: heading_highlight, widget: string }
               - { label: Description, name: description, widget: text }
               - { label: Background Image, name: background_image, widget: image }
-              - { label: Promotional Image, name: promotional_image, widget: image }
-              - { label: Promotional Image Alt, name: promotional_image_alt, widget: string }
+              - { label: Promotional Image, name: promotional_image, widget: image, required: false }
+              - { label: Promotional Image Alt, name: promotional_image_alt, widget: string, required: false }
           - label: Why Choose NYC Uno
             name: benefits
             widget: object

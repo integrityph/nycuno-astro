@@ -6,8 +6,8 @@ hero:
   heading_highlight: Less
   description: Fast, reliable, and affordable rides across New York City.
   background_image: /images/uploads/nycuno-landing-img1.jpg
-  promotional_image: /assets/img/NYC_UNO-5_OFF_d1_v1.jpg
-  promotional_image_alt: NYC UNO promotional offer
+  promotional_image: ''
+  promotional_image_alt: ''
 benefits:
   heading: Why Choose NYC Uno?
   items:

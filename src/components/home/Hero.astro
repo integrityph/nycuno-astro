@@ -79,12 +79,14 @@ const { hero } = Astro.props;
 
     <!-- Promotional image -->
     <div class="mx-auto w-full max-w-[440px] lg:mx-0 lg:max-w-[650px] lg:flex-1" data-reveal="up">
-      <img
-        data-key-path="hero.promotional_image"
-        src={asset(hero.promotional_image)}
-        alt={hero.promotional_image_alt}
-        class="h-auto w-full object-contain"
-      />
+      {hero.promotional_image && 
+        <img
+          data-key-path="hero.promotional_image"
+          src={asset(hero.promotional_image)}
+          alt={hero.promotional_image_alt}
+          class="h-auto w-full object-contain"
+        />
+      }
     </div>
   </div>
 </section>
